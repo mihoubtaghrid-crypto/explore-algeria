@@ -1,0 +1,40 @@
+# Explore Algeria — Front-end uniquement
+
+Prototype de site touristique « Explore Algeria » réalisé à partir du cahier de charge fourni dans `docs/`.
+
+## Lancer le site
+
+Aucune installation n'est nécessaire. Ouvrez `index.html` dans un navigateur, ou lancez un serveur local statique :
+
+```bash
+npx serve .
+```
+
+Les animations utilisent GSAP via CDN. Sans connexion, le site reste parfaitement lisible : seules les animations ne se déclenchent pas.
+
+## Pages
+
+| Fichier | Rôle |
+| --- | --- |
+| `index.html` | Accueil : hero, recherche rapide, destinations, régions, itinéraires, conseils |
+| `destinations.html` | 9 fiches filtrables par région / expérience / durée |
+| `destination.html?id=…` | Fiche détaillée (ex. `?id=ghardaia`), sources et destinations liées |
+| `regions.html` | Centre, Ouest, Est, Sud |
+| `itineraire.html` | 4 parcours thématiques avec timelines |
+| `conseils.html` | Préparation, respect des lieux, sources officielles |
+| `a-propos.html` | Positionnement, groupe, indicateurs |
+| `contact.html` | Formulaire de démonstration (aucun envoi réel) |
+
+## Structure des ressources
+
+- `assets/css/style.css` — système de design (glassmorphism, ombres flottantes, transformations 3D, responsive, `prefers-reduced-motion`).
+- `assets/js/data.js` — contenu éditorial des destinations et sources officielles.
+- `assets/js/main.js` — header/footer partagés, navigation mobile, barre de progression, animations GSAP/ScrollTrigger, filtres, recherche rapide, remplissage des fiches, formulaire.
+- `assets/images/*.svg` — illustrations vectorielles originales et libres de droits (autonomie hors ligne, aucun téléchargement d'images externes).
+
+## Notes
+
+- Aucun paiement, réservation ou compte utilisateur : le site reste un guide d'inspiration.
+- Les durées sont indicatives ; les conditions d'accès, horaires et formalités doivent être vérifiés auprès des sources officielles.
+- Identité visuelle : bleu profond, turquoise, sable, fond blanc cassé, typographies Montserrat / Lato.
+# explore-algeria
