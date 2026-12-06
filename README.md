@@ -36,5 +36,5 @@ Les animations utilisent GSAP via CDN. Sans connexion, le site reste parfaitemen
 
 - Aucun paiement, réservation ou compte utilisateur : le site reste un guide d'inspiration.
 - Les durées sont indicatives ; les conditions d'accès, horaires et formalités doivent être vérifiés auprès des sources officielles.
-- Identité visuelle : bleu profond, turquoise, sable, fond blanc cassé, typographies Montserrat / Lato.
+- Identité visuelle : vert profond, vert mint, sable, fond blanc cassé, typographies Montserrat / Lato.
 # explore-algeria
