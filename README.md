@@ -30,7 +30,7 @@ Les animations utilisent GSAP via CDN. Sans connexion, le site reste parfaitemen
 - `assets/css/style.css` — système de design (glassmorphism, ombres flottantes, transformations 3D, responsive, `prefers-reduced-motion`).
 - `assets/js/data.js` — contenu éditorial des destinations et sources officielles.
 - `assets/js/main.js` — header/footer partagés, navigation mobile, barre de progression, animations GSAP/ScrollTrigger, filtres, recherche rapide, remplissage des fiches, formulaire.
-- `assets/images/*.svg` — illustrations vectorielles originales et libres de droits (autonomie hors ligne, aucun téléchargement d'images externes).
+- `assets/img/*` — photographies fournies pour le projet (alger, tipaza, oran, tlemcen, constantine, kabylie, ghardaïa, timimoun, hoggar et hero-section).
 
 ## Notes
 

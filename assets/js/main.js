@@ -315,7 +315,7 @@
     const set = (sel, value) => { const el = $(sel, root); if (el) el.textContent = value; };
 
     const bg = $(".detail-bg", root);
-    if (bg) bg.style.backgroundImage = `url('assets/images/${d.image}.svg')`;
+    if (bg) bg.style.backgroundImage = `url('${d.image}')`;
 
     set("#detail-name", d.name);
     set("#detail-tagline", d.tagline);
@@ -346,7 +346,7 @@
       const others = (window.DESTINATIONS || []).filter(x => x.id !== d.id).slice(0, 3);
       related.innerHTML = others.map(o => `
         <a class="card" href="destination.html?id=${o.id}" data-tilt>
-          <div class="card-media"><img src="assets/images/${o.image}.svg" alt="Illustration de ${o.name}" loading="lazy"></div>
+          <div class="card-media"><img src="${o.image}" alt="Photo de ${o.name}" loading="lazy"></div>
           <div class="card-body">
             <div class="meta">${o.region} · ${o.type}</div>
             <h3>${o.name}</h3>

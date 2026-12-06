@@ -406,7 +406,7 @@ p {
   position: absolute;
   inset: -8%;
   z-index: -3;
-  background: url("../images/hero.svg") center/cover no-repeat;
+  background: url("../img/hero-section.png") center/cover no-repeat;
   transform: scale(1.08);
   will-change: transform;
 }
