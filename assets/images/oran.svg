@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0d4258"/><stop offset=".5" stop-color="#63a9b1"/><stop offset="1" stop-color="#d9c9a2"/></linearGradient>
+<linearGradient id="sea" x2="0" y2="1"><stop stop-color="#1a6f7c"/><stop offset="1" stop-color="#0e4552"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#fff0cf" stop-opacity=".75"/><stop offset="1" stop-color="#fff0cf" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="url(#sky)"/>
+<circle cx="800" cy="210" r="210" fill="url(#glow)"/>
+<circle cx="800" cy="210" r="40" fill="#fff3d6"/>
+<rect y="450" width="1200" height="350" fill="url(#sea)"/>
+<path d="M0 520 q50 -12 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0" fill="none" stroke="#d6f0ec" stroke-opacity=".22" stroke-width="3"/>
+<!-- city -->
+<path d="M0 800 V500 L70 500 L70 470 L120 470 L120 450 L170 450 L170 480 L230 480 L230 460 L290 460 L290 500 L360 500 L360 800Z" fill="#d9d6c8"/>
+<g fill="#7fa8ac" opacity=".7">
+<rect x="85" y="482" width="12" height="16"/><rect x="135" y="462" width="12" height="16"/><rect x="190" y="492" width="12" height="16"/><rect x="250" y="472" width="12" height="16"/><rect x="310" y="512" width="12" height="16"/>
+</g>
+<!-- fort on the right -->
+<path d="M860 800 V440 L910 440 L910 415 L960 415 L960 440 L1010 440 L1010 800Z" fill="#0e3a48"/>
+<rect x="932" y="385" width="18" height="32" fill="#0e3a48"/>
+<circle cx="960" cy="470" r="9" fill="#2ec4b6" opacity=".7"/>
+<path d="M1040 800 V520 L1090 500 L1140 530 L1200 510 V800Z" fill="#0b303c"/>
+<!-- harbour lights -->
+<g fill="#ffd98c" opacity=".8"><circle cx="420" cy="545" r="4"/><circle cx="470" cy="560" r="3"/><circle cx="640" cy="540" r="4"/><circle cx="700" cy="565" r="3"/></g>
+</svg>

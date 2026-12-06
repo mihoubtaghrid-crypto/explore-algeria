@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#3d2740"/><stop offset=".5" stop-color="#c46b57"/><stop offset="1" stop-color="#f0b06a"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#ffe0a8" stop-opacity=".8"/><stop offset="1" stop-color="#ffe0a8" stop-opacity="0"/></radialGradient>
+<linearGradient id="lake" x2="0" y2="1"><stop stop-color="#6c7f7a"/><stop offset="1" stop-color="#3b5450"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="url(#sky)"/>
+<circle cx="830" cy="240" r="230" fill="url(#glow)"/>
+<circle cx="830" cy="240" r="46" fill="#ffe6b6"/>
+<path d="M0 500 L260 460 L520 500 L800 450 L1200 490 V800 H0Z" fill="#8e4c42" opacity=".5"/>
+<!-- red ochre village -->
+<path d="M400 800 L440 540 L560 520 L600 570 L700 555 L740 500 L880 490 L920 570 L1040 560 L1080 800Z" fill="#a85440"/>
+<path d="M420 800 L455 560 L560 545 L595 590 L695 575 L735 525 L870 515 L905 585 L1020 575 L1060 800Z" fill="#c26a4a"/>
+<g fill="#df8c63">
+<rect x="480" y="500" width="34" height="60"/><rect x="520" y="480" width="34" height="80"/><rect x="560" y="505" width="34" height="55"/>
+<rect x="760" y="470" width="34" height="65"/><rect x="800" y="450" width="34" height="85"/><rect x="840" y="475" width="34" height="60"/>
+</g>
+<g fill="#f0c79a"><rect x="505" y="430" width="22" height="110"/><path d="M505 430 L516 400 L527 430Z"/><rect x="500" y="422" width="32" height="8"/></g>
+<!-- palms -->
+<g fill="#17442f">
+<path d="M250 760 Q220 690 250 640 Q280 690 250 760Z"/>
+<path d="M250 645 Q200 620 180 650 Q220 640 250 645Z"/><path d="M250 645 Q300 620 320 650 Q280 640 250 645Z"/>
+<path d="M250 645 Q220 600 240 580 Q255 615 250 645Z"/><path d="M250 645 Q280 600 260 580 Q245 615 250 645Z"/>
+<path d="M1120 770 Q1090 700 1120 650 Q1150 700 1120 770Z"/>
+<path d="M1120 655 Q1070 630 1050 660 Q1090 650 1120 655Z"/><path d="M1120 655 Q1170 630 1190 660 Q1150 650 1120 655Z"/>
+</g>
+<g stroke="#5b3325" stroke-width="7"><path d="M250 760 v-115 M1120 770 v-115"/></g>
+<!-- sebkha lake -->
+<path d="M0 800 Q140 740 320 780 T700 790 T1200 760 V800Z" fill="url(#lake)" opacity=".9"/>
+<path d="M60 785 q80 -10 160 0 t160 0" fill="none" stroke="#cfe0d8" stroke-opacity=".3" stroke-width="3"/>
+</svg>

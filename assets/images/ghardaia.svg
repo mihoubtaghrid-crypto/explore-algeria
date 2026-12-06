@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#3a2733"/><stop offset=".5" stop-color="#c47a4c"/><stop offset="1" stop-color="#e9b06a"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#ffd9a2" stop-opacity=".8"/><stop offset="1" stop-color="#ffd9a2" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="url(#sky)"/>
+<circle cx="840" cy="240" r="230" fill="url(#glow)"/>
+<circle cx="840" cy="240" r="46" fill="#ffe2ae"/>
+<!-- distant plateau -->
+<path d="M0 470 L250 440 L520 470 L820 435 L1200 475 V800 H0Z" fill="#8b4f39" opacity=".5"/>
+<!-- terraced oasis town -->
+<path d="M230 800 L270 560 L420 540 L470 620 L600 610 L650 520 L820 510 L870 600 L1010 590 L1050 800Z" fill="#c07a4a"/>
+<path d="M250 800 L290 580 L420 565 L460 640 L590 630 L640 545 L810 535 L860 620 L1000 610 L1030 800Z" fill="#d9975e"/>
+<!-- stacked houses -->
+<g fill="#e6ad72">
+<rect x="300" y="520" width="34" height="50"/><rect x="340" y="500" width="34" height="70"/><rect x="380" y="525" width="34" height="45"/>
+<rect x="660" y="490" width="34" height="60"/><rect x="700" y="470" width="34" height="80"/><rect x="740" y="495" width="34" height="55"/>
+<rect x="880" y="545" width="34" height="50"/><rect x="920" y="525" width="34" height="70"/>
+</g>
+<!-- minaret -->
+<g fill="#f0c793"><rect x="470" y="450" width="24" height="130"/><path d="M470 450 L482 415 L494 450Z"/><rect x="462" y="440" width="40" height="9"/></g>
+<!-- palms -->
+<g fill="#1f4a35">
+<path d="M150 760 Q120 690 150 640 Q180 690 150 760Z"/>
+<path d="M150 645 Q100 620 80 650 Q120 640 150 645Z"/><path d="M150 645 Q200 620 220 650 Q180 640 150 645Z"/>
+<path d="M150 645 Q120 600 140 580 Q155 615 150 645Z"/><path d="M150 645 Q180 600 160 580 Q145 615 150 645Z"/>
+<path d="M1080 770 Q1050 700 1080 650 Q1110 700 1080 770Z"/>
+<path d="M1080 655 Q1030 630 1010 660 Q1050 650 1080 655Z"/><path d="M1080 655 Q1130 630 1150 660 Q1110 650 1080 655Z"/>
+</g>
+<g stroke="#5b3a26" stroke-width="7"><path d="M150 760 v-110 M1080 770 v-115"/></g>
+<path d="M0 800 Q300 760 600 800 T1200 780 V800Z" fill="#6e412f" opacity=".7"/>
+</svg>

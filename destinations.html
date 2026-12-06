@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations — Explore Algeria</title>
+  <meta name="description" content="Fiches de destinations algériennes : côte, patrimoine, montagnes et Sahara. Filtrez par région, expérience et durée.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="destinations">
+  <div id="progress"></div>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="hero-bg" style="background-image:url('assets/images/alger.svg')" aria-hidden="true"></div>
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Accueil</a><span>/</span><span>Destinations</span></div>
+        <span class="eyebrow">Fiches de découverte</span>
+        <h1>Les destinations</h1>
+        <p class="lead">Neuf lieux représentatifs, du littoral au Sahara. Filtrez selon vos envies et ouvrez une fiche pour en savoir plus.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filters reveal" role="group" aria-label="Filtres de destinations">
+          <span class="filter-group-label">Région</span>
+          <button class="filter-chip active" data-group="region" data-value="all">Toutes</button>
+          <button class="filter-chip" data-group="region" data-value="Centre">Centre</button>
+          <button class="filter-chip" data-group="region" data-value="Ouest">Ouest</button>
+          <button class="filter-chip" data-group="region" data-value="Est">Est</button>
+          <button class="filter-chip" data-group="region" data-value="Sud">Sud</button>
+
+          <span class="filter-group-label">Type de tourisme</span>
+          <button class="filter-chip active" data-group="type" data-value="all">Tous</button>
+          <button class="filter-chip" data-group="type" data-value="cote">Côte et plages</button>
+          <button class="filter-chip" data-group="type" data-value="patrimoine">Villes et patrimoine</button>
+          <button class="filter-chip" data-group="type" data-value="nature">Montagnes et nature</button>
+          <button class="filter-chip" data-group="type" data-value="sahara">Sahara et oasis</button>
+
+          <span class="filter-group-label">Durée indicative</span>
+          <button class="filter-chip active" data-group="duration" data-value="all">Toutes</button>
+          <button class="filter-chip" data-group="duration" data-value="weekend">Week-end</button>
+          <button class="filter-chip" data-group="duration" data-value="court">Court séjour</button>
+          <button class="filter-chip" data-group="duration" data-value="long">3 jours et plus</button>
+        </div>
+
+        <div class="grid grid-3" id="destination-grid" data-reveal-group>
+          <a class="card" href="destination.html?id=alger" data-region="Centre" data-type="patrimoine" data-duration="court" data-tilt data-reveal-item>
+            <div class="card-media"><img src="assets/images/alger.svg" alt="Illustration d'Alger et de sa Casbah" loading="lazy"><span class="chip">Patrimoine</span></div>
+            <div class="card-body"><div class="meta">Centre · 2 à 3 jours</div><h3>Alger</h3><p>Une capitale aux mille facettes, entre Casbah et Méditerranée.</p><span class="card-link">Découvrir <span>→</span></span></div>
+          </a>
+          <a class="card" href="destination.html?id=tipaza" data-region="Centre" data-type="cote" data-duration="weekend" data-tilt data-reveal-item>
+            <div class="card-media"><img src="assets/images/tipaza.svg" alt="Illustration de Tipaza" loading="lazy"><span class="chip teal">Côte</span></div>
+            <div class="card-body"><div class="meta">Centre · 1 à 2 jours</div><h3>Tipaza</h3><p>Des ruines romaines face à la mer, à une heure d'Alger.</p><span class="card-link">Découvrir <span>→</span></span></div>
+          </a>
+          <a class="card" href="destination.html?id=oran" data-region="Ouest" data-type="cote" data-duration="court" data-tilt data-reveal-item>
+            <div class="card-media"><img src="assets/images/oran.svg" alt="Illustration d'Oran" loading="lazy"><span class="chip teal">Côte</span></div>
+            <div class="card-body"><div class="meta">Ouest · 2 jours</div><h3>Oran</h3><p>La ville portuaire, entre culture, mer et patrimoine.</p><span class="card-link">Découvrir <span>→</span></span></div>
+          </a>
+          <a class="card" href="destination.html?id=tlemcen" data-region="Ouest" data-type="patrimoine" data-duration="court" data-tilt data-reveal-item>
+            <div class="card-media"><img src="assets/images/tlemcen.svg" alt="Illustration de Tlemcen" loading="lazy"><span class="chip">Patrimoine</span></div>
+            <div class="card-body"><div class="meta">Ouest · 2 à 3 jours</div><h3>Tlemcen</h3><p>La perle de l'Ouest, capitale historique et spirituelle.</p><span class="card-link">Découvrir <span>→</span></span></div>
+          </a>
+          <a class="card" href="destination.html?id=constantine" data-region="Est" data-type="patrimoine" data-duration="court" data-tilt data-reveal-item>
+            <div class="card-media"><img src="assets/images/constantine.svg" alt="Illustration de Constantine" loading="lazy"><span class="chip">Patrimoine</span></div>
+            <div class="card-body"><div class="meta">Est · 2 jours</div><h3>Constantine</h3><p>Une ville suspendue au-dessus d'une gorge spectaculaire.</p><span class="card-link">Découvrir <span>→</span></span></div>
+          </a>
+          <a class="card" href="destination.html?id=kabylie" data-region="Centre" data-type="nature" data-duration="long" data-tilt data-reveal-item>
+            <div class="card-media"><img src="assets/images/kabylie.svg" alt="Illustration de la Kabylie" loading="lazy"><span class="chip">Nature</span></div>
+            <div class="card-body"><div class="meta">Centre · 3 à 4 jours</div><h3>Kabylie</h3><p>Forêts de cèdres, villages perchés et air de montagne.</p><span class="card-link">Découvrir <span>→</span></span></div>
+          </a>
+          <a class="card" href="destination.html?id=ghardaia" data-region="Sud" data-type="sahara" data-duration="court" data-tilt data-reveal-item>
+            <div class="card-media"><img src="assets/images/ghardaia.svg" alt="Illustration de Ghardaïa" loading="lazy"><span class="chip sand">Sahara</span></div>
+            <div class="card-body"><div class="meta">Sud · 2 à 3 jours</div><h3>Ghardaïa</h3><p>Une cité ocre posée dans la vallée du M'zab.</p><span class="card-link">Découvrir <span>→</span></span></div>
+          </a>
+          <a class="card" href="destination.html?id=timimoun" data-region="Sud" data-type="sahara" data-duration="long" data-tilt data-reveal-item>
+            <div class="card-media"><img src="assets/images/timimoun.svg" alt="Illustration de Timimoun" loading="lazy"><span class="chip sand">Sahara</span></div>
+            <div class="card-body"><div class="meta">Sud · 3 jours</div><h3>Timimoun</h3><p>L'oasis rouge au bord d'un lac de sebkha.</p><span class="card-link">Découvrir <span>→</span></span></div>
+          </a>
+          <a class="card" href="destination.html?id=tamanrasset" data-region="Sud" data-type="sahara" data-duration="long" data-tilt data-reveal-item>
+            <div class="card-media"><img src="assets/images/sahara.svg" alt="Illustration du Hoggar" loading="lazy"><span class="chip sand">Sahara</span></div>
+            <div class="card-body"><div class="meta">Sud · 4 jours et plus</div><h3>Tamanrasset & le Hoggar</h3><p>Le grand Sahara, ses montagnes et ses gravures rupestres.</p><span class="card-link">Découvrir <span>→</span></span></div>
+          </a>
+        </div>
+        <p class="no-results" id="no-results">Aucune destination ne correspond à ces critères. Essayez d'en retirer un.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Envie d'un parcours plutôt que d'une ville ?</h2>
+          <p>Découvrez nos itinéraires thématiques, pensés pour relier plusieurs étapes.</p>
+          <a href="itineraire.html" class="btn btn-primary btn-arrow">Voir les itinéraires</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

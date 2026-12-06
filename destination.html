@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destination — Explore Algeria</title>
+  <meta name="description" content="Fiche de destination : pourquoi visiter, activités, durée indicative, conseils et sources officielles.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="destinations">
+  <div id="progress"></div>
+  <div id="site-header"></div>
+
+  <main id="detail-root">
+    <section class="detail-hero">
+      <div class="detail-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="breadcrumb" style="justify-content:flex-start">
+          <a href="index.html">Accueil</a><span>/</span><a href="destinations.html">Destinations</a><span>/</span><span id="detail-name-crumb">Fiche</span>
+        </div>
+        <span class="eyebrow">Fiche destination</span>
+        <h1 id="detail-name">—</h1>
+        <p class="lead" id="detail-tagline" style="color:rgba(255,255,255,.85);max-width:640px">—</p>
+        <div class="detail-meta">
+          <span id="detail-region">—</span>
+          <span id="detail-type">—</span>
+          <span id="detail-duration">—</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="detail-layout">
+          <article class="prose reveal">
+            <span class="eyebrow">Pourquoi y aller</span>
+            <p id="detail-intro" style="font-size:1.1rem;color:var(--ink)">—</p>
+
+            <h2>À voir / à faire</h2>
+            <ul id="detail-highlights"></ul>
+
+            <h2>Quand y aller</h2>
+            <p id="detail-when">—</p>
+
+            <h2>Comment s'y rendre</h2>
+            <p id="detail-how">—</p>
+
+            <h2>Conseil de visite</h2>
+            <p id="detail-tip">—</p>
+
+            <p class="verified" id="detail-verified">—</p>
+          </article>
+
+          <aside>
+            <div class="side-card reveal">
+              <h4>En bref</h4>
+              <div class="info-row"><span>Région</span><span id="side-region">—</span></div>
+              <div class="info-row"><span>Expérience</span><span id="side-type">—</span></div>
+              <div class="info-row"><span>Durée indicative</span><span id="side-duration">—</span></div>
+              <div class="info-row"><span>Lieu</span><span id="detail-map">—</span></div>
+              <p class="form-note">Durées et informations présentées à titre indicatif. Vérifier les conditions locales avant le départ.</p>
+            </div>
+
+            <div class="side-card reveal" style="margin-top:1.6rem">
+              <h4>Sources officielles</h4>
+              <div id="detail-sources"></div>
+              <p class="verified">↗ Liens vers les organismes compétents</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background:var(--paper-warm);padding-top:0">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">À découvrir aussi</span>
+          <h2>Continuer l'exploration</h2>
+        </div>
+        <div class="grid grid-3" id="related-grid" data-reveal-group></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    // Mirror header values into the sidebar and breadcrumb.
+    document.addEventListener("DOMContentLoaded", function () {
+      const copy = [["#detail-name", "#detail-name-crumb"], ["#detail-region", "#side-region"], ["#detail-type", "#side-type"], ["#detail-duration", "#side-duration"]];
+      copy.forEach(pair => {
+        const src = document.querySelector(pair[0]);
+        const dst = document.querySelector(pair[1]);
+        if (src && dst) {
+          const update = () => { dst.textContent = src.textContent; };
+          update();
+          new MutationObserver(update).observe(src, { childList: true, characterData: true, subtree: true });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

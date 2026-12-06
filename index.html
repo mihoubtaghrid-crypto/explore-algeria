@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Algeria — De la Méditerranée au Sahara</title>
+  <meta name="description" content="Guide de découverte de l'Algérie : destinations, régions, itinéraires et conseils pratiques pour préparer un voyage.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="home">
+  <div id="progress"></div>
+  <div id="site-header"></div>
+
+  <main>
+    <!-- HERO -->
+    <section class="home-hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="orb orb-a" aria-hidden="true"></div>
+      <div class="orb orb-b" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy reveal">
+            <span class="eyebrow">Guide de découverte</span>
+            <h1>L'Algérie, <span>mille voyages en un pays.</span></h1>
+            <p class="lead">De la Méditerranée au Sahara, découvrez des lieux, des itinéraires et des idées pour préparer votre prochaine escapade — simplement.</p>
+            <div class="hero-actions">
+              <a href="#destinations" class="btn btn-primary btn-arrow">Explorer les destinations</a>
+              <a href="itineraire.html" class="btn btn-ghost">Voir les itinéraires</a>
+            </div>
+            <div class="hero-stats">
+              <div class="stat"><strong>9</strong><small>Fiches destination</small></div>
+              <div class="stat"><strong>4</strong><small>Régions à explorer</small></div>
+              <div class="stat"><strong>4</strong><small>Itinéraires-types</small></div>
+            </div>
+          </div>
+
+          <div class="qs-wrap">
+          <form class="quick-search" id="quick-search-form" aria-label="Recherche rapide">
+            <h3><span class="dot"></span> Trouver mon idée de voyage</h3>
+            <div class="field">
+              <label for="qs-region">Choisir une région</label>
+              <select id="qs-region" name="region">
+                <option value="all">Toutes les régions</option>
+                <option value="Centre">Centre</option>
+                <option value="Ouest">Ouest</option>
+                <option value="Est">Est</option>
+                <option value="Sud">Sud</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="qs-type">Choisir une expérience</label>
+              <select id="qs-type" name="type">
+                <option value="all">Toutes les expériences</option>
+                <option value="cote">Côte et plages</option>
+                <option value="patrimoine">Villes et patrimoine</option>
+                <option value="nature">Montagnes et nature</option>
+                <option value="sahara">Sahara et oasis</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="qs-duration">Durée du séjour</label>
+              <select id="qs-duration" name="duration">
+                <option value="all">Peu importe</option>
+                <option value="weekend">Week-end (1–2 jours)</option>
+                <option value="court">Court séjour (2–3 jours)</option>
+                <option value="long">Plus de 3 jours</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary btn-arrow">Voir les idées</button>
+            <p class="quick-result" id="quick-result" role="status"></p>
+          </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED DESTINATIONS -->
+    <section class="section" id="destinations">
+      <div class="orb orb-a" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Destinations à la une</span>
+          <h2>Quatre façons de découvrir le pays</h2>
+          <p>Une sélection courte pour commencer : des ruines au bord de la mer, des oasis ocre, des montagnes vertes et une medina historique.</p>
+        </div>
+        <div class="grid grid-4" data-reveal-group>
+          <a class="card" href="destination.html?id=tipaza" data-tilt data-reveal-item>
+            <div class="card-media"><img src="assets/images/tipaza.svg" alt="Illustration des ruines de Tipaza face à la mer" loading="lazy"><span class="chip teal">Côte</span></div>
+            <div class="card-body">
+              <div class="meta">Centre · 1 à 2 jours</div>
+              <h3>Tipaza</h3>
+              <p>Des ruines romaines face à la Méditerranée, à une heure d'Alger.</p>
+              <span class="card-link">Découvrir <span>→</span></span>
+            </div>
+          </a>
+          <a class="card" href="destination.html?id=ghardaia" data-tilt data-reveal-item>
+            <div class="card-media"><img src="assets/images/ghardaia.svg" alt="Illustration de la cité ocre de Ghardaïa" loading="lazy"><span class="chip sand">Sahara</span></div>
+            <div class="card-body">
+              <div class="meta">Sud · 2 à 3 jours</div>
+              <h3>Ghardaïa</h3>
+              <p>Une cité ocre posée dans la vallée du M'zab, entre palmeraies et patrimoine.</p>
+              <span class="card-link">Découvrir <span>→</span></span>
+            </div>
+          </a>
+          <a class="card" href="destination.html?id=kabylie" data-tilt data-reveal-item>
+            <div class="card-media"><img src="assets/images/kabylie.svg" alt="Illustration des montagnes de Kabylie" loading="lazy"><span class="chip">Nature</span></div>
+            <div class="card-body">
+              <div class="meta">Centre · 3 à 4 jours</div>
+              <h3>Kabylie</h3>
+              <p>Forêts de cèdres, villages perchés et air de montagne.</p>
+              <span class="card-link">Découvrir <span>→</span></span>
+            </div>
+          </a>
+          <a class="card" href="destination.html?id=tlemcen" data-tilt data-reveal-item>
+            <div class="card-media"><img src="assets/images/tlemcen.svg" alt="Illustration du patrimoine de Tlemcen" loading="lazy"><span class="chip">Patrimoine</span></div>
+            <div class="card-body">
+              <div class="meta">Ouest · 2 à 3 jours</div>
+              <h3>Tlemcen</h3>
+              <p>La perle de l'Ouest, capitale historique et spirituelle.</p>
+              <span class="card-link">Découvrir <span>→</span></span>
+            </div>
+          </a>
+        </div>
+        <div class="text-center" style="margin-top:2.5rem" data-reveal-item>
+          <a href="destinations.html" class="btn btn-dark btn-arrow">Toutes les destinations</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- REGIONS STRIP -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Explorer par région</span>
+          <h2>Quatre grandes portes d'entrée</h2>
+          <p>Le Centre, l'Ouest, l'Est et le Sud : chaque région raconte une autre histoire du pays.</p>
+        </div>
+        <div class="grid grid-4" data-reveal-group>
+          <a class="region-card" href="regions.html#centre" data-tilt data-reveal-item>
+            <div class="region-bg" style="background-image:url('assets/images/alger.svg')"></div>
+            <div class="region-content"><div class="tag">Centre</div><h3>Alger & ses alentours</h3><p>Capitale, côte et montagnes.</p></div>
+          </a>
+          <a class="region-card" href="regions.html#ouest" data-tilt data-reveal-item>
+            <div class="region-bg" style="background-image:url('assets/images/oran.svg')"></div>
+            <div class="region-content"><div class="tag">Ouest</div><h3>Oran & Tlemcen</h3><p>Patrimoine et littoral.</p></div>
+          </a>
+          <a class="region-card" href="regions.html#est" data-tilt data-reveal-item>
+            <div class="region-bg" style="background-image:url('assets/images/constantine.svg')"></div>
+            <div class="region-content"><div class="tag">Est</div><h3>Constantine</h3><p>Ville de ponts et de gorges.</p></div>
+          </a>
+          <a class="region-card" href="regions.html#sud" data-tilt data-reveal-item>
+            <div class="region-bg" style="background-image:url('assets/images/sahara.svg')"></div>
+            <div class="region-content"><div class="tag">Sud</div><h3>Sahara & oasis</h3><p>Dunes, palmeraies et Hoggar.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ITINERARIES -->
+    <section class="section" style="background:var(--paper-warm)">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Itinéraires inspirants</span>
+          <h2>Des idées de parcours prêts à adapter</h2>
+          <p>Des propositions indicatives pour relier plusieurs lieux. Durées et étapes sont à vérifier avant le départ.</p>
+        </div>
+        <div class="grid grid-3" data-reveal-group>
+          <div class="itin-card" data-reveal-item>
+            <div class="itin-num">01</div>
+            <h3>Escapade d'un week-end</h3>
+            <div class="itin-meta"><span>2 jours</span><span>Centre</span></div>
+            <p class="reveal" style="color:var(--muted);font-size:.92rem">Alger et Tipaza : culture le matin, mer l'après-midi.</p>
+            <ul class="timeline">
+              <li><strong>Jour 1</strong> — Alger : Casbah et baie</li>
+              <li><strong>Jour 2</strong> — Tipaza : ruines et plage</li>
+            </ul>
+            <a class="card-link" href="itineraire.html#weekend" style="margin-top:1rem">Voir l'itinéraire <span>→</span></a>
+          </div>
+          <div class="itin-card sand-top" data-reveal-item>
+            <div class="itin-num">02</div>
+            <h3>Circuit culturel</h3>
+            <div class="itin-meta"><span>5 à 6 jours</span><span>Ouest → Est</span></div>
+            <p style="color:var(--muted);font-size:.92rem">De Tlemcen à Constantine, un voyage dans l'histoire du pays.</p>
+            <ul class="timeline">
+              <li><strong>Étape 1</strong> — Tlemcen et sa medina</li>
+              <li><strong>Étape 2</strong> — Oran et Sidi El Houari</li>
+              <li><strong>Étape 3</strong> — Alger puis Constantine</li>
+            </ul>
+            <a class="card-link" href="itineraire.html#culturel" style="margin-top:1rem">Voir l'itinéraire <span>→</span></a>
+          </div>
+          <div class="itin-card navy-top" data-reveal-item>
+            <div class="itin-num">03</div>
+            <h3>Découverte du Sahara</h3>
+            <div class="itin-meta"><span>6 jours et +</span><span>Sud</span></div>
+            <p style="color:var(--muted);font-size:.92rem">Oasis, dunes et montagnes du Hoggar à un rythme volontairement lent.</p>
+            <ul class="timeline">
+              <li><strong>Étape 1</strong> — Ghardaïa et le M'zab</li>
+              <li><strong>Étape 2</strong> — Timimoun et le Gourara</li>
+              <li><strong>Étape 3</strong> — Tamanrasset et le Hoggar</li>
+            </ul>
+            <a class="card-link" href="itineraire.html#sahara" style="margin-top:1rem">Voir l'itinéraire <span>→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIPS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Conseils pratiques</span>
+          <h2>Bien préparer, c'est déjà voyager</h2>
+          <p>Quelques repères simples pour aborder une destination dans de bonnes conditions.</p>
+        </div>
+        <div class="grid grid-3" data-reveal-group>
+          <div class="tip-card" data-reveal-item>
+            <div class="tip-icon">✦</div>
+            <h3>Préparer son voyage</h3>
+            <p>Définir une durée réaliste, repérer les transports et garder une marge pour les imprévus.</p>
+            <a class="card-link" href="conseils.html">Lire les conseils <span>→</span></a>
+          </div>
+          <div class="tip-card" data-reveal-item>
+            <div class="tip-icon">❋</div>
+            <h3>Respecter les lieux</h3>
+            <p>Dans les sites naturels et les quartiers habités, adopter une attitude discrète et respectueuse.</p>
+            <a class="card-link" href="conseils.html#respect">Lire les conseils <span>→</span></a>
+          </div>
+          <div class="tip-card" data-reveal-item>
+            <div class="tip-icon">◎</div>
+            <h3>Vérifier les sources</h3>
+            <p>Horaires, accès et formalités évoluent : confirmer toujours auprès des organismes officiels.</p>
+            <a class="card-link" href="conseils.html#sources">Voir les sources <span>→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Prêt à trouver votre prochaine destination ?</h2>
+          <p>Parcourez les fiches, comparez les expériences et composez votre premier itinéraire.</p>
+          <a href="destinations.html" class="btn btn-primary btn-arrow">Explorer les fiches</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
