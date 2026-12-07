@@ -35,7 +35,7 @@ Les animations utilisent GSAP via CDN. Sans connexion, le site reste parfaitemen
 ## Documentation
 
 - [Cahier des charges du projet](docs/Cahier_des_charges_Projet.md) — objectifs, benchmarking, public cible, maquettes, sitemap, technologies et déclaration IA.
-- [Version PDF du cahier des charges](docs/Cahier_des_charges_Projet.pdf) — 11 pages, prête à imprimer ou à rendre.
+- [Version PDF du cahier des charges — version à jour](docs/Cahier_des_charges_Projet_UPDATED.pdf) — 11 pages, prête à imprimer ou à rendre. L'ancien `Cahier_des_charges_Projet.pdf` est remplacé par celui-ci (déclaration IA mise à jour).
 - [Guide express de soutenance](docs/Guide_express_soutenance.md) et [sa version PDF](docs/Guide_express_soutenance.pdf) — 3 pages, astuces pour modifier le site en direct.
 - [Sujet du projet](docs/projet.md) et [première version du cahier](docs/Cahier_des_charges_Explore_Algeria%20%281%29.md).
 

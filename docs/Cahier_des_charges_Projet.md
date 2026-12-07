@@ -30,9 +30,9 @@ Ce projet a une double finalité :
 | **Titre du site** | **Explore Algeria** | Nom court, mémorisable, compréhensible d'un public local et international. |
 | **Signature** | « De la Méditerranée au Sahara, découvrir l'Algérie autrement. » | Affichée dans la page « À propos » et dans le pied de page. |
 | **Nom de domaine choisi** | **explorealgeria.com** | À vérifier auprès d'un registraire avant achat. Alternatives : `explore-algeria.com`, `explorealgeria.dz`. Aucun domaine n'est actuellement acheté. |
-| **Hébergeur choisi** | **GitHub Pages** | Hébergement statique gratuit avec HTTPS intégré, adapté à un site en HTML/CSS/JS pur. Alternative possible : Netlify (même type de service, déploiement simple). |
+| **Hébergeur choisi** | **Vercel** | Plateforme d'hébergement statique avec HTTPS gratuit, déploiement simple depuis un dépôt Git et réseau CDN intégré, adaptée à un site en HTML/CSS/JS pur. Alternative possible : Netlify (service équivalent). |
 
-**Note sur le choix technique :** WordPress avait été envisagé au départ, mais le prototype livré est entièrement statique. Le trinôme a donc retenu un hébergeur statique, plus simple et sans coût, plutôt qu'un CMS qui ajouterait une base de données et des plugins inutiles pour cette version. Le nom de domaine et l'hébergement devront être validés avant une mise en ligne effective.
+**Note sur le choix technique :** WordPress avait été envisagé au départ, mais le prototype livré est entièrement statique. Le trinôme a donc retenu **Vercel**, une plateforme d'hébergement statique plus simple et sans coût pour ce projet, plutôt qu'un CMS qui ajouterait une base de données et des plugins inutiles pour cette version. Le nom de domaine et l'hébergement devront être validés avant une mise en ligne effective.
 
 ---
 
@@ -197,16 +197,15 @@ Seules les technologies réellement employées dans le site livré sont listées
 
 ## 8. Encadrement de l'intelligence artificielle
 
-**Outil utilisé :** assistant IA intégré à l'environnement de développement OpenCode (modèle *Hy4 flash Free*).
+**Outil utilisé :** **Claude**, assistant IA d'Anthropic.
 
 **Parties du projet concernées :**
 
-- Rédaction et structuration du présent cahier des charges à partir du sujet `docs/projet.md` et de la première version du cahier.
-- Génération des fichiers du site : pages HTML, feuille `assets/css/style.css`, scripts `assets/js/data.js` et `assets/js/main.js`.
-- Création des maquettes filaires et du sitemap au format SVG.
-- Automatisation de la capture des sites concurrents via Microsoft Edge en mode headless.
+- **JavaScript et fonctionnalités :** génération des scripts `assets/js/data.js` et `assets/js/main.js` (menu mobile, filtres des destinations, recherche rapide, fiches détaillées, formulaire de contact et animations au défilement).
+- **CSS :** aide déterminante pour la feuille `assets/css/style.css` : palette de couleurs, mise en page responsive, cartes vitrées, ombres flottantes, transformations 3D et transitions.
+- **HTML :** quelques suggestions ponctuelles concernant uniquement la structuration des pages ; l'essentiel du balisage a été écrit par le trinôme.
 
-**Nature de l'aide obtenue :** propositions de code HTML/CSS/JavaScript, mise en forme du contenu éditorial, vérification de la cohérence des liens et de la syntaxe, corrections de contraste et de responsive. Les temps de chargement indiqués dans le benchmarking ont été **mesurés**, non estimés par l'IA. Les photographies ont été fournies par le groupe et n'ont pas été générées par l'IA.
+**Nature de l'aide obtenue :** génération du code JavaScript et des fonctionnalités du site, accompagnement important pour le CSS (couleurs, espacements, contrastes, adaptation mobile) et simples recommandations de structure pour le HTML. Les temps de chargement indiqués dans le benchmarking ont été **mesurés** par le trinôme, non estimés par l'IA. Les photographies ont été fournies par le groupe et n'ont pas été générées par l'IA.
 
 **Confirmation du trinôme :** nous, membres du trinôme, confirmons avoir relu, vérifié et compris l'ensemble du code et des contenus générés avec l'aide de l'outil mentionné, et nous en assumons la responsabilité pour le rendu et la soutenance.
 
