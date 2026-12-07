@@ -119,15 +119,21 @@
 
     const header = $(".site-header");
     const progress = $("#progress");
+    const hero = $(".home-hero, .page-hero, .detail-hero");
     const onScroll = () => {
       const y = window.scrollY;
-      if (header) header.classList.toggle("scrolled", y > 30);
+      // Keep the inverted (light) header while the hero is still behind the
+      // navbar, then restore the normal dark-on-glass header once it has passed.
+      const navHeight = header ? header.offsetHeight : 70;
+      const solid = hero ? hero.getBoundingClientRect().bottom <= navHeight : y > 30;
+      if (header) header.classList.toggle("scrolled", solid);
       if (progress) {
         const h = document.documentElement.scrollHeight - window.innerHeight;
         progress.style.width = (h > 0 ? (y / h) * 100 : 0) + "%";
       }
     };
     window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
     onScroll();
   }
   initNav();

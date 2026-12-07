@@ -249,6 +249,8 @@ p {
   justify-content: space-between;
   gap: 1rem;
 }
+/* The header starts transparent over the hero: light/inverted content.
+   .site-header.scrolled is applied once the hero has scrolled behind it. */
 .brand {
   display: flex;
   align-items: center;
@@ -257,21 +259,24 @@ p {
   font-weight: 800;
   font-size: 1.15rem;
   letter-spacing: -0.02em;
-  color: var(--forest);
+  color: #fff;
   z-index: 2;
+  transition: color 0.35s ease;
 }
 .brand-mark {
   width: 36px;
   height: 36px;
   border-radius: 12px;
-  background: linear-gradient(140deg, var(--mint), var(--forest));
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.45);
   display: grid;
   place-items: center;
   color: #fff;
-  box-shadow: 0 6px 16px rgba(10, 46, 33, 0.25);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+  transition: background 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
 }
 .brand-mark svg { width: 20px; height: 20px; }
-.brand span.accent { color: var(--mint-dark); }
+.brand span.accent { color: var(--sand-soft); transition: color 0.35s ease; }
 
 .nav-links {
   display: flex;
@@ -286,9 +291,10 @@ p {
   padding: 0.55rem 0.9rem;
   font-weight: 600;
   font-size: 0.92rem;
-  color: var(--forest);
+  color: rgba(255, 255, 255, 0.94);
   border-radius: 100px;
-  transition: color 0.3s ease, background 0.3s ease;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.35);
+  transition: color 0.35s ease, background 0.35s ease, text-shadow 0.35s ease;
 }
 .nav-links a::after {
   content: "";
@@ -297,48 +303,84 @@ p {
   bottom: 6px;
   width: 0;
   height: 2px;
-  background: var(--mint);
+  background: var(--sand-soft);
   border-radius: 2px;
   transform: translateX(-50%);
   transition: width 0.3s var(--ease);
 }
 .nav-links a:hover::after,
 .nav-links a.active::after { width: 18px; }
-.nav-links a.active { color: var(--mint-dark); }
+.nav-links a.active { color: var(--sand-soft); }
 .nav-cta {
   padding: 0.6rem 1.2rem;
-  background: var(--forest);
-  color: #fff !important;
+  background: var(--mint);
+  color: var(--forest-deep) !important;
   border-radius: 100px;
   font-weight: 700;
   font-size: 0.88rem;
-  box-shadow: 0 8px 20px rgba(10, 46, 33, 0.18);
-  transition: transform 0.3s var(--ease), background 0.3s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+  text-shadow: none;
+  transition: transform 0.3s var(--ease), background 0.35s ease, color 0.35s ease, box-shadow 0.35s ease;
 }
 .nav-cta::after { display: none; }
-.nav-cta:hover { background: var(--mint-dark); transform: translateY(-2px); }
+.nav-cta:hover { background: #fff; transform: translateY(-2px); }
 
 .menu-toggle {
   display: none;
   width: 44px;
   height: 44px;
   border-radius: 12px;
-  border: 1px solid rgba(10, 46, 33, 0.12);
-  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.14);
   z-index: 2;
   cursor: pointer;
   padding: 0;
   place-items: center;
+  transition: background 0.35s ease, border-color 0.35s ease;
 }
 .menu-toggle span {
   display: block;
   width: 20px;
   height: 2px;
-  background: var(--forest);
+  background: #fff;
   border-radius: 2px;
   margin: 4px auto;
-  transition: transform 0.35s var(--ease), opacity 0.25s ease;
+  transition: transform 0.35s var(--ease), opacity 0.25s ease, background 0.35s ease;
 }
+
+/* Solid state: the hero has passed behind the navbar. */
+.site-header.scrolled .brand { color: var(--forest); }
+.site-header.scrolled .brand-mark {
+  background: linear-gradient(140deg, var(--mint), var(--forest));
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 6px 16px rgba(10, 46, 33, 0.25);
+}
+.site-header.scrolled .brand span.accent { color: var(--mint-dark); }
+.site-header.scrolled .nav-links a {
+  color: var(--forest);
+  text-shadow: none;
+}
+.site-header.scrolled .nav-links a::after { background: var(--mint); }
+.site-header.scrolled .nav-links a.active { color: var(--mint-dark); }
+.site-header.scrolled .nav-cta {
+  background: var(--forest);
+  color: #fff !important;
+  box-shadow: 0 8px 20px rgba(10, 46, 33, 0.18);
+}
+.site-header.scrolled .nav-cta:hover { background: var(--mint-dark); }
+.site-header.scrolled .menu-toggle {
+  border-color: rgba(10, 46, 33, 0.12);
+  background: rgba(255, 255, 255, 0.6);
+}
+.site-header.scrolled .menu-toggle span { background: var(--forest); }
+
+/* Mobile dropdown is a light panel, so keep it dark in both states. */
+.menu-open .nav-links a { color: var(--forest); text-shadow: none; }
+.menu-open .nav-links a.active { color: var(--mint-dark); }
+.menu-open .nav-links a::after { background: var(--mint); }
+.menu-open .nav-cta { background: var(--forest); color: #fff !important; box-shadow: none; }
+.menu-open .nav-cta:hover { background: var(--mint-dark); }
 .menu-open .menu-toggle span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
 .menu-open .menu-toggle span:nth-child(2) { opacity: 0; }
 .menu-open .menu-toggle span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
