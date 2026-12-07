@@ -32,6 +32,12 @@ Les animations utilisent GSAP via CDN. Sans connexion, le site reste parfaitemen
 - `assets/js/main.js` — header/footer partagés, navigation mobile, barre de progression, animations GSAP/ScrollTrigger, filtres, recherche rapide, remplissage des fiches, formulaire.
 - `assets/img/*` — photographies fournies pour le projet (alger, tipaza, oran, tlemcen, constantine, kabylie, ghardaïa, timimoun, hoggar et hero-section).
 
+## Documentation
+
+- [Cahier des charges du projet](docs/Cahier_des_charges_Projet.md) — objectifs, benchmarking, public cible, maquettes, sitemap, technologies et déclaration IA.
+- [Version PDF du cahier des charges](docs/Cahier_des_charges_Projet.pdf) — 11 pages, prête à imprimer ou à rendre.
+- [Sujet du projet](docs/projet.md) et [première version du cahier](docs/Cahier_des_charges_Explore_Algeria%20%281%29.md).
+
 ## Notes
 
 - Aucun paiement, réservation ou compte utilisateur : le site reste un guide d'inspiration.
